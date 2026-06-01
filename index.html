@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>STPCMS – Smart Teaching Practice & Classroom Management System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     LANDING / PUBLIC PAGES
+════════════════════════════════════════════ -->
+
+<!-- NAV -->
+<nav class="main-nav" id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <div class="brand-icon">🎓</div>
+      <div class="brand-text">
+        <span class="brand-name">STPCMS</span>
+        <span class="brand-tagline">Smart Teaching System</span>
+      </div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" class="nav-link active" onclick="showPage('home')">Home</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('about')">About</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('features')">Features</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('contact')">Contact</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('help')">Help Center</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-dark-toggle" id="darkToggle" title="Toggle Dark Mode">🌙</button>
+      <div class="nav-login-group">
+        <button class="btn-outline" onclick="showPage('login-teacher')">Teacher Login</button>
+        <button class="btn-primary" onclick="showPage('login-admin')">Admin Login</button>
+      </div>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HOME PAGE ── -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape s1"></div>
+      <div class="shape s2"></div>
+      <div class="shape s3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🏆 YK EDUCATION </div>
+      <h1 class="hero-title">Smart Teaching Practice &amp; <em>Classroom Management</em> System</h1>
+      <p class="hero-sub">Empowering Teachers, Students, Parents &amp; NCOE Trainees with an intelligent digital learning ecosystem — powered by AI.</p>
+      <div class="hero-cta">
+        <button class="btn-hero-primary" onclick="showPage('register')">Get Started Free</button>
+        <button class="btn-hero-outline" onclick="showPage('features')">Explore Features</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-num" data-target="1250">0</span><span class="hstat-lbl">Students</span></div>
+        <div class="hstat"><span class="hstat-num" data-target="84">0</span><span class="hstat-lbl">Teachers</span></div>
+        <div class="hstat"><span class="hstat-num" data-target="36">0</span><span class="hstat-lbl">Subjects</span></div>
+        <div class="hstat"><span class="hstat-num" data-target="98">0</span><span class="hstat-lbl">% Satisfaction</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hcard hcard1">
+          <div class="hcard-icon">📊</div>
+          <div class="hcard-title">Live Analytics</div>
+          <div class="hcard-sub">Real-time school insights</div>
+        </div>
+        <div class="hcard hcard2">
+          <div class="hcard-icon">🤖</div>
+          <div class="hcard-title">AI Assistant</div>
+          <div class="hcard-sub">Smart lesson planning</div>
+        </div>
+        <div class="hcard hcard3">
+          <div class="hcard-icon">📱</div>
+          <div class="hcard-title">Mobile Ready</div>
+          <div class="hcard-sub">Access anywhere</div>
+        </div>
+        <div class="hcard hcard4 main-hcard">
+          <div class="school-logo-placeholder">
+            <div class="slp-inner">🏫</div>
+          </div>
+          <h3>Your School</h3>
+          <p>Smart Digital Campus</p>
+          <div class="mini-chart">
+            <div class="mc-bar" style="height:60%"></div>
+            <div class="mc-bar" style="height:80%"></div>
+            <div class="mc-bar" style="height:55%"></div>
+            <div class="mc-bar" style="height:90%"></div>
+            <div class="mc-bar" style="height:70%"></div>
+            <div class="mc-bar" style="height:85%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROLE CARDS -->
+  <section class="role-section">
+    <div class="section-header">
+      <div class="section-badge">Designed For Everyone</div>
+      <h2>Choose Your Role</h2>
+      <p>STPCMS is built for every stakeholder in the school ecosystem</p>
+    </div>
+    <div class="role-grid">
+      <div class="role-card" onclick="showPage('login-admin')">
+        <div class="role-icon admin">👑</div>
+        <h3>Administrator</h3>
+        <p>Full control over school operations, users, analytics &amp; system settings</p>
+        <button class="role-btn">Admin Login</button>
+      </div>
+      <div class="role-card" onclick="showPage('login-teacher')">
+        <div class="role-icon teacher">📚</div>
+        <h3>Teacher</h3>
+        <p>Manage classes, attendance, assignments, quizzes &amp; student progress</p>
+        <button class="role-btn">Teacher Login</button>
+      </div>
+      <div class="role-card" onclick="showPage('login-student')">
+        <div class="role-icon student">🎒</div>
+        <h3>Student</h3>
+        <p>View timetables, submit work, take quizzes &amp; track your progress</p>
+        <button class="role-btn">Student Login</button>
+      </div>
+      <div class="role-card" onclick="showPage('login-parent')">
+        <div class="role-icon parent">👨‍👩‍👦</div>
+        <h3>Parent</h3>
+        <p>Monitor your child's attendance, results &amp; communicate with teachers</p>
+        <button class="role-btn">Parent Login</button>
+      </div>
+      <div class="role-card ncoe" onclick="showPage('login-teacher')">
+        <div class="role-icon ncoe-icon">🎓</div>
+        <h3>NCOE Trainee</h3>
+        <p>Digital teaching portfolio, lesson uploads, mentor reports &amp; reflection journals</p>
+        <button class="role-btn ncoe-btn">Trainee Login</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES OVERVIEW -->
+  <section class="features-overview">
+    <div class="section-header light">
+      <div class="section-badge dark">Powerful Features</div>
+      <h2>Everything You Need</h2>
+      <p>A complete school management ecosystem in one platform</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card"><span class="feat-ico">🤖</span><h4>AI Tools</h4><p>AI Lesson Planner, Quiz Generator, Question Paper Builder &amp; Teaching Assistant Chatbot</p></div>
+      <div class="feat-card"><span class="feat-ico">📋</span><h4>Attendance</h4><p>QR-based attendance, real-time tracking, automated reports &amp; parent notifications</p></div>
+      <div class="feat-card"><span class="feat-ico">📝</span><h4>Exams &amp; Quizzes</h4><p>Online exams, auto-marking, question bank &amp; digital certificates</p></div>
+      <div class="feat-card"><span class="feat-ico">📊</span><h4>Analytics</h4><p>Interactive charts, performance insights, school-wide reports &amp; predictive analysis</p></div>
+      <div class="feat-card"><span class="feat-ico">🎓</span><h4>Teaching Practice</h4><p>Digital portfolio, mentor feedback, observation reports &amp; progress tracker for NCOE trainees</p></div>
+      <div class="feat-card"><span class="feat-ico">💬</span><h4>Communication</h4><p>Internal messaging, announcements, parent-teacher chat &amp; notification center</p></div>
+      <div class="feat-card"><span class="feat-ico">📚</span><h4>Library</h4><p>Book catalog, borrowing records, return tracking &amp; library reports</p></div>
+      <div class="feat-card"><span class="feat-ico">🖥️</span><h4>Virtual Classroom</h4><p>Live sessions, digital whiteboard, resource sharing &amp; participation tracker</p></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col brand-col">
+        <div class="footer-brand">🎓 STPCMS</div>
+        <p>Smart Teaching Practice &amp; Classroom Management System — empowering Sri Lankan schools with cutting-edge technology.</p>
+        <div class="social-links">
+          <a href="#">📘</a><a href="#">🐦</a><a href="#">📷</a><a href="#">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('home')">Home</a></li>
+          <li><a href="#" onclick="showPage('about')">About Us</a></li>
+          <li><a href="#" onclick="showPage('features')">Features</a></li>
+          <li><a href="#" onclick="showPage('register')">Register</a></li>
+          <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Logins</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('login-admin')">Admin Login</a></li>
+          <li><a href="#" onclick="showPage('login-teacher')">Teacher Login</a></li>
+          <li><a href="#" onclick="showPage('login-student')">Student Login</a></li>
+          <li><a href="#" onclick="showPage('login-parent')">Parent Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="contact-list">
+          <li>📍 NCOE, Sri Lanka</li>
+          <li>📞 +94 11 234 5678</li>
+          <li>✉️ info@stpcms.lk</li>
+          <li>🌐 www.stpcms.lk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 STPCMS – Smart Teaching Practice &amp; Classroom Management System. All Rights Reserved.</p>
+      <p>Designed for All Island NCOE Teacher Trainee ICT Competition 2025</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ── ABOUT PAGE ── -->
+<div id="page-about" class="page">
+  <div class="public-page-header">
+    <h1>About <em>STPCMS</em></h1>
+    <p>Our mission to transform Sri Lankan education through technology</p>
+  </div>
+  <div class="public-page-body">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>Our Vision</h2>
+        <p>STPCMS is a comprehensive Smart Teaching Practice &amp; Classroom Management System designed to bridge the gap between traditional teaching methods and modern digital education. Built specifically for Sri Lankan schools and NCOE teacher trainees, our platform integrates cutting-edge AI tools with intuitive classroom management features.</p>
+        <h2>Our Mission</h2>
+        <p>To empower every teacher, student, parent, and administrator with intelligent digital tools that enhance learning outcomes, streamline school operations, and support NCOE teaching practice requirements.</p>
+        <div class="about-stats-grid">
+          <div class="astat"><div class="astat-num">1,250+</div><div class="astat-lbl">Students</div></div>
+          <div class="astat"><div class="astat-num">84+</div><div class="astat-lbl">Teachers</div></div>
+          <div class="astat"><div class="astat-num">5+</div><div class="astat-lbl">Years</div></div>
+          <div class="astat"><div class="astat-num">100%</div><div class="astat-lbl">Digital</div></div>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="about-card"><h3>🎓 NCOE Focused</h3><p>Special teaching practice module designed specifically for NCOE trainees with digital portfolios, mentor feedback, and observation reports.</p></div>
+        <div class="about-card"><h3>🤖 AI Powered</h3><p>Integrated AI tools for lesson planning, quiz generation, question papers, and student performance analysis.</p></div>
+        <div class="about-card"><h3>🌍 Multilingual</h3><p>Full support for English, Sinhala, and Tamil — ensuring accessibility for all Sri Lankan educators.</p></div>
+        <div class="about-card"><h3>📱 Mobile First</h3><p>Responsive design optimized for smartphones, tablets, and desktops — access from anywhere.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="public-footer-link"><button class="btn-primary" onclick="showPage('home')">← Back to Home</button></div>
+</div>
+
+<!-- ── FEATURES PAGE ── -->
+<div id="page-features" class="page">
+  <div class="public-page-header">
+    <h1>System <em>Features</em></h1>
+    <p>A complete digital school management ecosystem</p>
+  </div>
+  <div class="public-page-body">
+    <div class="feat-categories">
+      <div class="feat-cat">
+        <div class="feat-cat-header"><span>👑</span><h3>Admin Features</h3></div>
+        <ul><li>Manage Students, Teachers &amp; Parents</li><li>Manage Subjects &amp; Classes</li><li>Manage Timetables &amp; Attendance</li><li>Manage Exams &amp; Assignments</li><li>Generate Reports &amp; Analytics</li><li>System Settings &amp; User Management</li><li>Library Management</li><li>AI Tools Management</li></ul>
+      </div>
+      <div class="feat-cat">
+        <div class="feat-cat-header"><span>📚</span><h3>Teacher Features</h3></div>
+        <ul><li>Mark Attendance (QR Supported)</li><li>Create Assignments &amp; Quizzes</li><li>Upload Learning Resources</li><li>Enter Marks &amp; Monitor Progress</li><li>Lesson Planning Tools</li><li>Behaviour Monitoring</li><li>Classroom Announcements</li><li>Resource Sharing</li></ul>
+      </div>
+      <div class="feat-cat">
+        <div class="feat-cat-header"><span>🎒</span><h3>Student Features</h3></div>
+        <ul><li>View Timetable &amp; Attendance</li><li>Submit Assignments &amp; Take Quizzes</li><li>Download Learning Resources</li><li>View Results &amp; Progress</li><li>Goal Tracking &amp; Achievement Badges</li><li>Notification Center</li><li>Virtual Classroom Access</li><li>Digital Certificates</li></ul>
+      </div>
+      <div class="feat-cat">
+        <div class="feat-cat-header"><span>👨‍👩‍👦</span><h3>Parent Features</h3></div>
+        <ul><li>View Child Attendance &amp; Results</li><li>Parent-Teacher Communication</li><li>Progress Notifications</li><li>Meeting Scheduler</li><li>Progress Reports</li><li>Fee Management</li></ul>
+      </div>
+      <div class="feat-cat ncoe-cat">
+        <div class="feat-cat-header"><span>🎓</span><h3>Teaching Practice (NCOE)</h3></div>
+        <ul><li>Digital Teaching Portfolio</li><li>Teaching Practice Attendance</li><li>Lesson Plan Uploads</li><li>Mentor &amp; Peer Observation Reports</li><li>Reflection Journal</li><li>Evaluation Reports</li><li>Micro Teaching Records</li><li>Progress Tracker</li><li>Teaching Resources Repository</li><li>Mentor Feedback System</li></ul>
+      </div>
+      <div class="feat-cat ai-cat">
+        <div class="feat-cat-header"><span>🤖</span><h3>AI Features</h3></div>
+        <ul><li>AI Lesson Planner Interface</li><li>AI Quiz Generator</li><li>AI Question Paper Generator</li><li>AI Teaching Assistant Chatbot</li><li>AI Student Performance Analysis</li><li>AI Recommendation Engine</li><li>AI Classroom Insights Dashboard</li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="public-footer-link"><button class="btn-primary" onclick="showPage('home')">← Back to Home</button></div>
+</div>
+
+<!-- ── CONTACT PAGE ── -->
+<div id="page-contact" class="page">
+  <div class="public-page-header">
+    <h1>Contact <em>Us</em></h1>
+    <p>Get in touch with our support team</p>
+  </div>
+  <div class="public-page-body">
+    <div class="contact-layout">
+      <div class="contact-form-box">
+        <h3>Send a Message</h3>
+        <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your full name" class="form-input"/></div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com" class="form-input"/></div>
+        <div class="form-group"><label>Subject</label><input type="text" placeholder="How can we help?" class="form-input"/></div>
+        <div class="form-group"><label>Message</label><textarea placeholder="Your message..." class="form-input" rows="5"></textarea></div>
+        <button class="btn-primary full-btn" onclick="showToast('Message sent successfully! We will respond within 24 hours.')">Send Message</button>
+      </div>
+      <div class="contact-info-box">
+        <h3>Contact Information</h3>
+        <div class="cinfo"><span>📍</span><div><strong>Address</strong><p>NCOE Campus, Sri Lanka</p></div></div>
+        <div class="cinfo"><span>📞</span><div><strong>Phone</strong><p>+94 11 234 5678</p></div></div>
+        <div class="cinfo"><span>✉️</span><div><strong>Email</strong><p>info@stpcms.lk</p></div></div>
+        <div class="cinfo"><span>🕐</span><div><strong>Office Hours</strong><p>Mon–Fri: 8:00 AM – 5:00 PM</p></div></div>
+        <div class="cinfo"><span>🌐</span><div><strong>Website</strong><p>www.stpcms.lk</p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="public-footer-link"><button class="btn-primary" onclick="showPage('home')">← Back to Home</button></div>
+</div>
+
+<!-- ── HELP CENTER PAGE ── -->
+<div id="page-help" class="page">
+  <div class="public-page-header">
+    <h1>Help <em>Center</em></h1>
+    <p>Find answers and guides for using STPCMS</p>
+  </div>
+  <div class="public-page-body">
+    <div class="help-search-bar">
+      <input type="text" placeholder="🔍  Search help articles..." class="help-search-input" id="helpSearch" onkeyup="filterHelp()"/>
+    </div>
+    <div class="help-grid" id="helpGrid">
+      <div class="help-card" data-topic="login account password">
+        <div class="help-icon">🔐</div>
+        <h4>Account &amp; Login</h4>
+        <ul><li>How to login as Admin</li><li>Forgot password recovery</li><li>Change your password</li><li>Account security tips</li></ul>
+      </div>
+      <div class="help-card" data-topic="attendance qr mark">
+        <div class="help-icon">📋</div>
+        <h4>Attendance Management</h4>
+        <ul><li>How to mark attendance</li><li>Using QR attendance</li><li>View attendance reports</li><li>Export attendance data</li></ul>
+      </div>
+      <div class="help-card" data-topic="assignment quiz exam create">
+        <div class="help-icon">📝</div>
+        <h4>Assignments &amp; Exams</h4>
+        <ul><li>Create an assignment</li><li>Create an online quiz</li><li>Set up an exam</li><li>Auto-marking system</li></ul>
+      </div>
+      <div class="help-card" data-topic="teaching practice portfolio lesson ncoe">
+        <div class="help-icon">🎓</div>
+        <h4>Teaching Practice (NCOE)</h4>
+        <ul><li>Upload lesson plans</li><li>Submit observation reports</li><li>Use the reflection journal</li><li>Track teaching progress</li></ul>
+      </div>
+      <div class="help-card" data-topic="ai lesson planner quiz generator">
+        <div class="help-icon">🤖</div>
+        <h4>AI Tools Guide</h4>
+        <ul><li>Using AI Lesson Planner</li><li>AI Quiz Generator</li><li>AI Question Paper Builder</li><li>AI Chatbot usage</li></ul>
+      </div>
+      <div class="help-card" data-topic="report analytics chart">
+        <div class="help-icon">📊</div>
+        <h4>Reports &amp; Analytics</h4>
+        <ul><li>Generate student reports</li><li>View school analytics</li><li>Export data to PDF</li><li>Reading chart data</li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="public-footer-link"><button class="btn-primary" onclick="showPage('home')">← Back to Home</button></div>
+</div>
+
+<!-- ── REGISTER PAGE ── -->
+<div id="page-register" class="page">
+  <div class="auth-page">
+    <div class="auth-left">
+      <div class="auth-brand">🎓 STPCMS</div>
+      <h2>Join the Smart School Ecosystem</h2>
+      <p>Register your school and start your digital transformation journey today.</p>
+      <div class="auth-features">
+        <div class="af">✅ Free for NCOE Trainees</div>
+        <div class="af">✅ Full AI Tools Access</div>
+        <div class="af">✅ Mobile &amp; Desktop</div>
+        <div class="af">✅ Multilingual Support</div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <h3>Create Your Account</h3>
+        <div class="tab-group">
+          <button class="tab-btn active" onclick="setRegTab('student')">Student</button>
+          <button class="tab-btn" onclick="setRegTab('teacher')">Teacher</button>
+          <button class="tab-btn" onclick="setRegTab('parent')">Parent</button>
+        </div>
+        <div class="form-group"><label>Full Name</label><input type="text" placeholder="Enter full name" class="form-input"/></div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="Enter email" class="form-input"/></div>
+        <div class="form-group"><label>Password</label><input type="password" placeholder="Create password" class="form-input"/></div>
+        <div class="form-group"><label>Confirm Password</label><input type="password" placeholder="Confirm password" class="form-input"/></div>
+        <div class="form-group" id="regExtraField"><label>Grade / Class</label><input type="text" placeholder="e.g., Grade 10 - Section A" class="form-input"/></div>
+        <button class="btn-primary full-btn" onclick="showToast('Registration successful! An admin will activate your account shortly.')">Register Now</button>
+        <p class="auth-switch">Already have an account? <a href="#" onclick="showPage('login-student')">Login here</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     LOGIN PAGES
+══════════════════════════════════════════ -->
+
+<!-- ADMIN LOGIN -->
+<div id="page-login-admin" class="page">
+  <div class="auth-page">
+    <div class="auth-left admin-auth">
+      <div class="auth-brand">🎓 STPCMS</div>
+      <h2>Administrator Portal</h2>
+      <p>Full system access for school administrators and management personnel.</p>
+      <div class="demo-creds">
+        <h4>🔑 Demo Credentials</h4>
+        <div class="cred-row"><span>Username:</span><strong>YoonusKhan</strong></div>
+        <div class="cred-row"><span>Password:</span><strong>Admin@2025</strong></div>
+        <div class="cred-row"><span>Role:</span><strong>System Administrator</strong></div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <div class="auth-avatar admin-av">👑</div>
+        <h3>Admin Login</h3>
+        <div class="form-group"><label>Username</label><input type="text" id="adminUser" placeholder="Enter username" class="form-input" value="YoonusKhan"/></div>
+        <div class="form-group"><label>Password</label><input type="password" id="adminPass" placeholder="Enter password" class="form-input" value="Admin@2025"/></div>
+        <div class="form-check"><input type="checkbox" id="remAdm"/><label for="remAdm">Remember me</label></div>
+        <button class="btn-primary full-btn" onclick="adminLogin()">Login as Administrator</button>
+        <p class="auth-switch"><a href="#" onclick="showPage('home')">← Back to Home</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TEACHER LOGIN -->
+<div id="page-login-teacher" class="page">
+  <div class="auth-page">
+    <div class="auth-left teacher-auth">
+      <div class="auth-brand">🎓 STPCMS</div>
+      <h2>Teacher Portal</h2>
+      <p>Access your classroom tools, lesson plans, attendance, and student management.</p>
+      <div class="demo-creds">
+        <h4>🔑 Demo Credentials</h4>
+        <div class="cred-row"><span>Email:</span><strong>teacher@stpcms.lk</strong></div>
+        <div class="cred-row"><span>Password:</span><strong>Teacher@2025</strong></div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <div class="auth-avatar teacher-av">📚</div>
+        <h3>Teacher Login</h3>
+        <div class="form-group"><label>Email</label><input type="email" id="teacherEmail" placeholder="Enter email" class="form-input" value="teacher@stpcms.lk"/></div>
+        <div class="form-group"><label>Password</label><input type="password" id="teacherPass" placeholder="Enter password" class="form-input" value="Teacher@2025"/></div>
+        <button class="btn-primary full-btn" onclick="teacherLogin()">Login as Teacher</button>
+        <p class="auth-switch">NCOE Trainee? Use same login | <a href="#" onclick="showPage('home')">← Home</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STUDENT LOGIN -->
+<div id="page-login-student" class="page">
+  <div class="auth-page">
+    <div class="auth-left student-auth">
+      <div class="auth-brand">🎓 STPCMS</div>
+      <h2>Student Portal</h2>
+      <p>Access your timetable, assignments, quizzes, results, and achievements.</p>
+      <div class="demo-creds">
+        <h4>🔑 Demo Credentials</h4>
+        <div class="cred-row"><span>Student ID:</span><strong>STU001</strong></div>
+        <div class="cred-row"><span>Password:</span><strong>Student@2025</strong></div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <div class="auth-avatar student-av">🎒</div>
+        <h3>Student Login</h3>
+        <div class="form-group"><label>Student ID</label><input type="text" placeholder="e.g., STU001" class="form-input" value="STU001"/></div>
+        <div class="form-group"><label>Password</label><input type="password" placeholder="Enter password" class="form-input" value="Student@2025"/></div>
+        <button class="btn-primary full-btn" onclick="showDashboard('student')">Login as Student</button>
+        <p class="auth-switch">New student? <a href="#" onclick="showPage('register')">Register here</a> | <a href="#" onclick="showPage('home')">← Home</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PARENT LOGIN -->
+<div id="page-login-parent" class="page">
+  <div class="auth-page">
+    <div class="auth-left parent-auth">
+      <div class="auth-brand">🎓 STPCMS</div>
+      <h2>Parent Portal</h2>
+      <p>Stay connected with your child's academic progress and school activities.</p>
+      <div class="demo-creds">
+        <h4>🔑 Demo Credentials</h4>
+        <div class="cred-row"><span>Email:</span><strong>parent@stpcms.lk</strong></div>
+        <div class="cred-row"><span>Password:</span><strong>Parent@2025</strong></div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <div class="auth-avatar parent-av">👨‍👩‍👦</div>
+        <h3>Parent Login</h3>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="Enter email" class="form-input" value="parent@stpcms.lk"/></div>
+        <div class="form-group"><label>Password</label><input type="password" placeholder="Enter password" class="form-input" value="Parent@2025"/></div>
+        <button class="btn-primary full-btn" onclick="showDashboard('parent')">Login as Parent</button>
+        <p class="auth-switch"><a href="#" onclick="showPage('home')">← Back to Home</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     ADMIN DASHBOARD
+══════════════════════════════════════════ -->
+<div id="page-dashboard-admin" class="page dashboard-page">
+  <div class="dash-layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="adminSidebar">
+      <div class="sidebar-brand">
+        <div class="sb-icon">🎓</div>
+        <div class="sb-text"><span class="sb-name">STPCMS</span><span class="sb-role">Admin Panel</span></div>
+        <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+      </div>
+      <div class="sidebar-user">
+        <div class="su-avatar">👑</div>
+        <div class="su-info">
+          <strong>YoonusKhan</strong>
+          <span>System Administrator</span>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="snav-group">
+          <div class="snav-label">Main</div>
+          <a class="snav-item active" href="#" onclick="loadAdminSection('overview')"><span>🏠</span>Dashboard Overview</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('analytics')"><span>📊</span>Analytics</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('notifications')"><span>🔔</span>Notifications <span class="badge">5</span></a>
+        </div>
+        <div class="snav-group">
+          <div class="snav-label">User Management</div>
+          <a class="snav-item" href="#" onclick="loadAdminSection('students')"><span>🎒</span>Students</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('teachers')"><span>📚</span>Teachers</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('parents')"><span>👨‍👩‍👦</span>Parents</a>
+        </div>
+        <div class="snav-group">
+          <div class="snav-label">Academic</div>
+          <a class="snav-item" href="#" onclick="loadAdminSection('classes')"><span>🏫</span>Classes</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('subjects')"><span>📖</span>Subjects</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('timetable')"><span>📅</span>Timetable</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('attendance')"><span>✅</span>Attendance</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('assignments')"><span>📝</span>Assignments</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('exams')"><span>📋</span>Examinations</a>
+        </div>
+        <div class="snav-group">
+          <div class="snav-label">Special Modules</div>
+          <a class="snav-item" href="#" onclick="loadAdminSection('teaching-practice')"><span>🎓</span>Teaching Practice</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('ai-tools')"><span>🤖</span>AI Tools</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('virtual-classroom')"><span>🖥️</span>Virtual Classroom</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('library')"><span>📚</span>Library</a>
+        </div>
+        <div class="snav-group">
+          <div class="snav-label">System</div>
+          <a class="snav-item" href="#" onclick="loadAdminSection('reports')"><span>📈</span>Reports</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('announcements')"><span>📢</span>Announcements</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('events')"><span>🗓️</span>Events</a>
+          <a class="snav-item" href="#" onclick="loadAdminSection('settings')"><span>⚙️</span>Settings</a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="logout-btn" onclick="logoutConfirm()">🚪 Logout</button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dash-main" id="dashMain">
+      <div class="dash-topbar">
+        <div class="topbar-left">
+          <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+          <div class="topbar-breadcrumb" id="topbarBreadcrumb">Dashboard / Overview</div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-search">
+            <input type="text" placeholder="🔍 Search..." id="dashSearch" onkeyup="dashboardSearch()"/>
+          </div>
+          <button class="topbar-btn" title="Dark Mode" onclick="toggleDark()">🌙</button>
+          <button class="topbar-btn" title="Notifications" onclick="loadAdminSection('notifications')">🔔<span class="tb-badge">5</span></button>
+          <div class="topbar-user">
+            <div class="tu-avatar">👑</div>
+            <div class="tu-info">
+              <strong>YoonusKhan</strong>
+              <span>Admin</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DASHBOARD CONTENT AREA -->
+      <div class="dash-content" id="dashContent">
+        <!-- Loaded dynamically via JS -->
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- TEACHER DASHBOARD -->
+<div id="page-dashboard-teacher" class="page dashboard-page">
+  <div class="dash-layout">
+    <aside class="sidebar" id="teacherSidebar">
+      <div class="sidebar-brand">
+        <div class="sb-icon">🎓</div>
+        <div class="sb-text"><span class="sb-name">STPCMS</span><span class="sb-role">Teacher Panel</span></div>
+        <button class="sidebar-close" onclick="toggleSidebar2()">✕</button>
+      </div>
+      <div class="sidebar-user">
+        <div class="su-avatar">📚</div>
+        <div class="su-info"><strong>Ms. Perera</strong><span>Mathematics Teacher</span></div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="snav-group">
+          <div class="snav-label">Main</div>
+          <a class="snav-item active" href="#" onclick="loadTeacherSection('overview')"><span>🏠</span>My Dashboard</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('attendance')"><span>✅</span>Mark Attendance</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('assignments')"><span>📝</span>Assignments</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('quizzes')"><span>❓</span>Quizzes</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('marks')"><span>🏆</span>Enter Marks</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('lesson-plans')"><span>📋</span>Lesson Plans</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('resources')"><span>📁</span>Resources</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('students')"><span>🎒</span>My Students</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('teaching-practice')"><span>🎓</span>Teaching Practice</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('ai-tools')"><span>🤖</span>AI Tools</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('virtual-class')"><span>🖥️</span>Virtual Classroom</a>
+          <a class="snav-item" href="#" onclick="loadTeacherSection('messages')"><span>💬</span>Messages</a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="logout-btn" onclick="logoutConfirm()">🚪 Logout</button>
+      </div>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-topbar">
+        <div class="topbar-left">
+          <button class="sidebar-toggle" onclick="toggleSidebar2()">☰</button>
+          <div class="topbar-breadcrumb" id="teacherBreadcrumb">Teacher / Dashboard</div>
+        </div>
+        <div class="topbar-right">
+          <button class="topbar-btn" onclick="toggleDark()">🌙</button>
+          <button class="topbar-btn">🔔<span class="tb-badge">3</span></button>
+          <div class="topbar-user"><div class="tu-avatar teacher-av-sm">📚</div><div class="tu-info"><strong>Ms. Perera</strong><span>Teacher</span></div></div>
+        </div>
+      </div>
+      <div class="dash-content" id="teacherDashContent"></div>
+    </main>
+  </div>
+</div>
+
+<!-- STUDENT DASHBOARD -->
+<div id="page-dashboard-student" class="page dashboard-page">
+  <div class="dash-layout">
+    <aside class="sidebar student-sidebar">
+      <div class="sidebar-brand">
+        <div class="sb-icon">🎓</div>
+        <div class="sb-text"><span class="sb-name">STPCMS</span><span class="sb-role">Student Panel</span></div>
+      </div>
+      <div class="sidebar-user">
+        <div class="su-avatar">🎒</div>
+        <div class="su-info"><strong>Kamal Perera</strong><span>Grade 11 – Section A</span></div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="snav-item active" href="#" onclick="loadStudentSection('overview')"><span>🏠</span>My Dashboard</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('timetable')"><span>📅</span>Timetable</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('assignments')"><span>📝</span>Assignments</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('quizzes')"><span>❓</span>Online Quizzes</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('results')"><span>🏆</span>My Results</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('attendance')"><span>✅</span>Attendance</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('resources')"><span>📁</span>Resources</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('goals')"><span>🎯</span>Goals &amp; Badges</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('virtual-class')"><span>🖥️</span>Virtual Classroom</a>
+        <a class="snav-item" href="#" onclick="loadStudentSection('profile')"><span>👤</span>My Profile</a>
+      </nav>
+      <div class="sidebar-footer"><button class="logout-btn" onclick="logoutConfirm()">🚪 Logout</button></div>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-topbar">
+        <div class="topbar-left"><div class="topbar-breadcrumb">Student / Dashboard</div></div>
+        <div class="topbar-right">
+          <button class="topbar-btn" onclick="toggleDark()">🌙</button>
+          <button class="topbar-btn">🔔<span class="tb-badge">2</span></button>
+          <div class="topbar-user"><div class="tu-avatar student-av-sm">🎒</div><div class="tu-info"><strong>Kamal</strong><span>Student</span></div></div>
+        </div>
+      </div>
+      <div class="dash-content" id="studentDashContent"></div>
+    </main>
+  </div>
+</div>
+
+<!-- PARENT DASHBOARD -->
+<div id="page-dashboard-parent" class="page dashboard-page">
+  <div class="dash-layout">
+    <aside class="sidebar parent-sidebar">
+      <div class="sidebar-brand">
+        <div class="sb-icon">🎓</div>
+        <div class="sb-text"><span class="sb-name">STPCMS</span><span class="sb-role">Parent Panel</span></div>
+      </div>
+      <div class="sidebar-user">
+        <div class="su-avatar">👨‍👩‍👦</div>
+        <div class="su-info"><strong>Mr. Karunathilake</strong><span>Parent of: Kamal Perera</span></div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="snav-item active" href="#" onclick="loadParentSection('overview')"><span>🏠</span>My Dashboard</a>
+        <a class="snav-item" href="#" onclick="loadParentSection('attendance')"><span>✅</span>Child Attendance</a>
+        <a class="snav-item" href="#" onclick="loadParentSection('results')"><span>🏆</span>Child Results</a>
+        <a class="snav-item" href="#" onclick="loadParentSection('assignments')"><span>📝</span>Assignments</a>
+        <a class="snav-item" href="#" onclick="loadParentSection('communication')"><span>💬</span>Communication</a>
+        <a class="snav-item" href="#" onclick="loadParentSection('meetings')"><span>📅</span>Meetings</a>
+        <a class="snav-item" href="#" onclick="loadParentSection('notifications')"><span>🔔</span>Notifications</a>
+      </nav>
+      <div class="sidebar-footer"><button class="logout-btn" onclick="logoutConfirm()">🚪 Logout</button></div>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-topbar">
+        <div class="topbar-left"><div class="topbar-breadcrumb">Parent / Dashboard</div></div>
+        <div class="topbar-right">
+          <button class="topbar-btn" onclick="toggleDark()">🌙</button>
+          <button class="topbar-btn">🔔<span class="tb-badge">1</span></button>
+          <div class="topbar-user"><div class="tu-avatar">👨‍👩‍👦</div><div class="tu-info"><strong>Mr. K.</strong><span>Parent</span></div></div>
+        </div>
+      </div>
+      <div class="dash-content" id="parentDashContent"></div>
+    </main>
+  </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div id="toast" class="toast"></div>
+
+<!-- MODAL -->
+<div id="modal" class="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
